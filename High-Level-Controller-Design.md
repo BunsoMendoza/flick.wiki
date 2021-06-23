@@ -1,0 +1,1 @@
+This page focuses on the URLs that will be used by the program. What URL variables are supported? What are their valid values? What "state" needs to be tracked? Where will that state be stored? What security precautions need to be taken? How will invalid requests be handled?
